@@ -1,0 +1,13 @@
+# Backup and swap files
+*~
+*.bak
+*.swp
+*.orig
+
+# Python caches
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
